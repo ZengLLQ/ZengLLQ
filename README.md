@@ -5,13 +5,13 @@
 ## **✦ ABOUT ME**
 
 <p align="justify">
-  Alright, I’m a <b>Computer Science undergrad</b> with a habit of going down proper rabbit holes across <b>computational science</b>, <b>decentralised protocols</b>, <b>local first desktop systems</b>, and <b>fullstack web apps</b>. Most days you’ll catch me peeking under the bonnet to turn heavy maths, PDE solvers, consensus mechanics, and ledger invariants into software that actually pulls its weight, no faff attached. I’ve still got a soft spot for clever systems, distant places, and stories with a bit of magic left in them, so have a nosey through my repositories tab if you fancy seeing what I’ve been tinkering with lately.
+  Alright, I’m a <b>Computer Science undergrad</b> with a habit of going down proper rabbit holes across <b>computational bio &amp; chemistry</b>, <b>decentralised finance &amp; cryptography</b>, <b>systems &amp; interactive apps</b>, and <b>computational physics</b>. Most days you’ll catch me peeking under the bonnet to turn heavy maths, PDE solvers, consensus mechanics, and ledger invariants into software that actually pulls its weight, no faff attached. I’ve still got a soft spot for clever systems, distant places, and stories with a bit of magic left in them, so have a nosey through my repositories tab if you fancy seeing what I’ve been tinkering with lately.
 </p>
 
 ## **✦ TECH STACK**
 
 <p align="center">
-  <img src="assets/tech-domains.svg" alt="ZengLLQ Core Engineering Domains · Computational Science, DeFi &amp; Cryptography, Systems &amp; Desktop, Fullstack &amp; Web" width="100%" />
+  <img src="assets/tech-domains.svg" alt="ZengLLQ Core Engineering Domains · Bio, Chem &amp; Pharma, DeFi &amp; Cryptography, Systems, Apps &amp; Games, Physics &amp; Quantum" width="100%" />
 </p>
 
 <table>

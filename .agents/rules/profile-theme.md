@@ -23,11 +23,11 @@ When creating or updating `README.md`, stats widgets, badges, or SVG assets in t
 ## Repository Ground Truth
 
 - **Zero Aspirational Claims**: Every language, runtime, framework, or database shown in `README.md` and `assets/*.svg` MUST correspond to at least one real public repository under `ZengLLQ`.
-- **4 Verified Project Pillars** across `assets/header.svg` and `assets/tech-domains.svg`:
-  1. **01 · Computational Science** (Bio/Chem · Physics · SciML: `Python`, `Julia`, `Rust`, `Go`)
-  2. **02 · DeFi & Cryptography** (AMM · Perps · BFT · ZK · PQC: `Solidity`, `Move`, `Cairo`, `Rust`, `Go`)
-  3. **03 · Systems & Desktop** (Orchestration · Ledgers · GUI: `Rust`, `Tauri 2`, `Slint`, `C++20`)
-  4. **04 · Fullstack & Web** (Web Apps · CV Audio · 3D UI: `TypeScript`, `Next.js`, `Go`, `C#`)
+- **4 Verified Project Pillars** across `assets/header.svg` and `assets/tech-domains.svg` (totalling 220 public repos):
+  1. **01 · Bio, Chem & Pharma** (Drug Design · Bioprocess · Med: `Python`, `Julia`, `Rust`, `Go`)
+  2. **02 · DeFi & Cryptography** (AMM · Perps · BFT · ZK · PQC: `Solidity`, `Move`, `Cairo`, `Rust`)
+  3. **03 · Systems, Apps & Games** (Desktop · Ledgers · Web · CLI: `Rust`, `TypeScript`, `Python`, `Go`)
+  4. **04 · Physics & Quantum** (CFD · Astro · QEC · PINNs: `Rust`, `Python`, `Julia`, `Go`)
 
 ## GitHub README Animated SVG Guardrails
 
