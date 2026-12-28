@@ -23,7 +23,7 @@
   <line x1="1" y1="32.5" x2="1011" y2="32.5" stroke="#322b4f" stroke-width="1"/>
 
   <path d="M22 11.5 L23.3 15.2 L27 16.5 L23.3 17.8 L22 21.5 L20.7 17.8 L17 16.5 L20.7 15.2 Z" fill="#bd93f9"/>
-  <text x="34" y="20" class="mono" font-size="10" letter-spacing="1"><tspan fill="#c4b5fd">CORE ENGINEERING DOMAINS</tspan><tspan fill="#9489b8">&#160;&#160;//&#160;&#160;4 VERIFIED REPOSITORY PILLARS</tspan></text>
+  <text x="34" y="20" class="mono" font-size="10" letter-spacing="1"><tspan fill="#c4b5fd" font-weight="700">CORE ENGINEERING DOMAINS</tspan><tspan fill="#9489b8">&#160;&#160;//&#160;&#160;4 VERIFIED REPOSITORY PILLARS</tspan></text>
 
   <text x="980" y="20" text-anchor="end" class="mono" font-size="10" fill="#9489b8" letter-spacing="0.8">zengllq://domain.atlas</text>
   <circle cx="991" cy="16.5" r="2.8" fill="#bd93f9">
@@ -45,7 +45,7 @@
       <circle cx="39.5" cy="63.5" r="1.4" fill="#c4b5fd" stroke="none"/>
     </g>
     <text x="48" y="64" class="mono" font-size="9" fill="#9489b8" letter-spacing="0.8">01 // 100+ REPOS</text>
-    <text x="29" y="83" font-size="13" font-weight="600" fill="#faf5ff">Computational Science</text>
+    <text x="29" y="83" font-size="13" font-weight="700" fill="#faf5ff">Computational Science</text>
     <text x="29" y="100" class="mono" font-size="9" fill="#c4b5fd">Bio/Chem &#183; Physics &#183; SciML</text>
     <text x="29" y="114" class="mono" font-size="8.5" fill="#9489b8">Python &#183; Julia &#183; Rust &#183; Go</text>
     <rect x="29" y="122" width="210" height="3" rx="1.5" fill="#2b2447"/>
@@ -65,7 +65,7 @@
       <line x1="283.5" y1="60.5" x2="286.5" y2="61.5"/>
     </g>
     <text x="299" y="64" class="mono" font-size="9" fill="#9489b8" letter-spacing="0.8">02 // 65+ REPOS</text>
-    <text x="277" y="83" font-size="13" font-weight="600" fill="#faf5ff">DeFi &amp; Cryptography</text>
+    <text x="277" y="83" font-size="13" font-weight="700" fill="#faf5ff">DeFi &amp; Cryptography</text>
     <text x="277" y="100" class="mono" font-size="9" fill="#c4b5fd">AMM &#183; Perps &#183; BFT &#183; ZK &#183; PQC</text>
     <text x="277" y="114" class="mono" font-size="8.5" fill="#9489b8">Solidity &#183; Move &#183; Cairo &#183; Rust</text>
     <rect x="277" y="122" width="210" height="3" rx="1.5" fill="#2b2447"/>
@@ -86,7 +86,7 @@
       <circle cx="528" cy="64.5" r="0.8" fill="#bd93f9" stroke="none"/>
     </g>
     <text x="543" y="64" class="mono" font-size="9" fill="#9489b8" letter-spacing="0.8">03 // 25+ REPOS</text>
-    <text x="525" y="83" font-size="13" font-weight="600" fill="#faf5ff">Systems &amp; Desktop</text>
+    <text x="525" y="83" font-size="13" font-weight="700" fill="#faf5ff">Systems &amp; Desktop</text>
     <text x="525" y="100" class="mono" font-size="9" fill="#c4b5fd">Orchestration &#183; Ledgers &#183; GUI</text>
     <text x="525" y="114" class="mono" font-size="8.5" fill="#9489b8">Rust &#183; Tauri 2 &#183; Slint &#183; C++20</text>
     <rect x="525" y="122" width="210" height="3" rx="1.5" fill="#2b2447"/>
@@ -106,7 +106,7 @@
       <line x1="777.5" y1="59.5" x2="777.5" y2="65.5"/>
     </g>
     <text x="792" y="64" class="mono" font-size="9" fill="#9489b8" letter-spacing="0.8">04 // 20+ REPOS</text>
-    <text x="773" y="83" font-size="13" font-weight="600" fill="#faf5ff">Fullstack &amp; Web</text>
+    <text x="773" y="83" font-size="13" font-weight="700" fill="#faf5ff">Fullstack &amp; Web</text>
     <text x="773" y="100" class="mono" font-size="9" fill="#c4b5fd">Web Apps &#183; CV Audio &#183; 3D UI</text>
     <text x="773" y="114" class="mono" font-size="8.5" fill="#9489b8">TypeScript &#183; Next.js &#183; Go &#183; C#</text>
     <rect x="773" y="122" width="210" height="3" rx="1.5" fill="#2b2447"/>
